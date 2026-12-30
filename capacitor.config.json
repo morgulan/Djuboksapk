@@ -1,0 +1,8 @@
+{
+  "appId": "hr.soundbox.pro",
+  "appName": "SOUNDBOX PRO",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
